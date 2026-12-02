@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Primeiros Sinais — Ravel Dunningham</title>
-<meta name="description" content="Faça Primeiros Sinais gratuitamente e registre o que você vê no corredor, na porta, na chave e no animal.">
+<meta name="description" content="Faça Primeiros Sinais e registre o que você vê no corredor, na porta, na chave e no animal.">
 <meta name="theme-color" content="#120f0a">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
@@ -12,17 +12,17 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="O Código Interno">
 <meta property="og:title" content="Primeiros Sinais — O Código Interno">
-<meta property="og:description" content="Uma experiência gratuita para observar como você escolhe, reage e avança.">
+<meta property="og:description" content="Uma experiência guiada para observar como você escolhe, reage e avança.">
 <meta property="og:url" content="https://ocodigointerno.com.br/dinamica.html">
 <meta property="og:image" content="https://ocodigointerno.com.br/assets/og-dinamica-4-simbolos-20260916.jpg">
 <meta property="og:image:secure_url" content="https://ocodigointerno.com.br/assets/og-dinamica-4-simbolos-20260916.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Primeiros Sinais — uma experiência gratuita do Código Interno">
+<meta property="og:image:alt" content="Primeiros Sinais, uma experiência guiada do Código Interno">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Primeiros Sinais — O Código Interno">
-<meta name="twitter:description" content="Uma experiência gratuita para observar como você escolhe, reage e avança.">
+<meta name="twitter:description" content="Uma experiência guiada para observar como você escolhe, reage e avança.">
 <meta name="twitter:image" content="https://ocodigointerno.com.br/assets/og-dinamica-4-simbolos-20260916.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -36,7 +36,7 @@ body{background:var(--deep);color:var(--cream);font-family:'DM Sans',sans-serif;
 .top-bar-inner{display:flex;align-items:center;gap:.7rem}
 .dot{width:6px;height:6px;background:var(--gold);border-radius:50%;animation:pulse 2s ease-in-out infinite}
 .top-bar p{font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(245,240,232,.35)}
-.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:5rem 1.5rem 4rem;position:relative;overflow:hidden}
+.hero{min-height:auto;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:clamp(4.5rem,9vw,7rem) 1.5rem clamp(4rem,8vw,6rem);position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;width:700px;height:700px;background:radial-gradient(circle,rgba(201,168,76,.08) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
 .badge{display:inline-block;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--deep);background:var(--gold);padding:.45rem 1.4rem;margin-bottom:2rem;font-weight:500;opacity:0;animation:fadeUp .7s ease forwards .1s}
 .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,10vw,5.2rem);font-weight:300;line-height:1;color:var(--cream);letter-spacing:-.02em;margin-bottom:1.2rem;opacity:0;animation:fadeUp .7s ease forwards .3s}
@@ -50,6 +50,8 @@ body{background:var(--deep);color:var(--cream);font-family:'DM Sans',sans-serif;
 .div-line{flex:1;height:1px;background:rgba(201,168,76,.15)}
 .div-text{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92rem;color:rgba(201,168,76,.4);white-space:nowrap}
 .section-label{font-size:.58rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:1rem}
+.testimonials-section{padding:clamp(3.5rem,7vw,5.5rem) 1.5rem;background:#15110c;border-top:1px solid rgba(201,168,76,.1);border-bottom:1px solid rgba(201,168,76,.1)}
+.testimonials-inner{max-width:900px;margin:0 auto}.testimonials-section h2{font:300 clamp(2rem,5vw,3.3rem)/1.12 'Cormorant Garamond',serif;margin:0 0 2rem;max-width:720px}.testimonial-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.testimonial-card{margin:0;padding:clamp(1.6rem,4vw,2.4rem);border:1px solid rgba(201,168,76,.2);font:300 clamp(1.05rem,2vw,1.3rem)/1.7 'Cormorant Garamond',serif;color:rgba(245,240,232,.72)}.testimonial-card cite{display:block;margin-top:1.25rem;color:rgba(201,168,76,.65);font:500 .58rem 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase}@media(max-width:650px){.testimonial-grid{grid-template-columns:1fr}}
 .audio-section{padding:4rem 1.5rem;text-align:center}
 .audio-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,6vw,3rem);font-weight:300;line-height:1.15;margin-bottom:.8rem}
 .audio-section h2 em{font-style:italic;color:var(--gold-light)}
@@ -105,8 +107,6 @@ textarea:focus{border-color:rgba(201,168,76,.45)}
 .btn-send{animation:btnGlow 2.8s ease-in-out infinite}
 .btn-send:active{transform:scale(.98)}
 .btn-send svg{width:18px;height:18px;flex-shrink:0}
-.btn-next{display:flex;width:max-content;max-width:100%;margin:1rem auto 0;padding:.95rem 1.5rem;border:1px solid rgba(201,168,76,.55);color:var(--gold);font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .25s,color .25s,transform .2s}
-.btn-next:hover{background:rgba(201,168,76,.1);color:var(--cream);transform:translateY(-2px)}
 .send-note{margin-top:1rem;font-size:.74rem;color:rgba(245,240,232,.2);font-style:italic}
 .val-msg{display:none;margin-top:.8rem;font-size:.8rem;color:rgba(232,180,80,.7)}
 .next-section{background:var(--deep2);padding:3.5rem 1.5rem;border-top:1px solid rgba(201,168,76,.08)}
@@ -122,14 +122,6 @@ textarea:focus{border-color:rgba(201,168,76,.45)}
 .proof-text{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:rgba(245,240,232,.58);line-height:1.85;margin-bottom:1rem}
 
 /* ── UPSELL BLOCK ── */
-.upsell-section{padding:3rem 1.5rem;text-align:center;border-top:1px solid rgba(201,168,76,.08)}
-.upsell-inner{max-width:520px;margin:0 auto}
-.upsell-eyebrow{font-size:.55rem;letter-spacing:.32em;text-transform:uppercase;color:rgba(245,240,232,.2);display:block;margin-bottom:1.2rem}
-.upsell-text{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:rgba(245,240,232,.4);line-height:1.8;margin-bottom:1.6rem}
-.upsell-text strong{color:rgba(245,240,232,.6);font-style:normal}
-.btn-upsell{display:inline-flex;align-items:center;gap:.6rem;border:1px solid rgba(201,168,76,.3);color:rgba(201,168,76,.7);font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;padding:.85rem 2rem;text-decoration:none;transition:border-color .3s,color .3s,box-shadow .3s;background:transparent}
-.btn-upsell:hover{border-color:rgba(201,168,76,.7);color:var(--gold);box-shadow:0 0 28px rgba(201,168,76,.15)}
-.btn-upsell svg{width:14px;height:14px;opacity:.6}
 
 .proof-author{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,168,76,.45)}
 footer{background:#060504;padding:1.5rem;text-align:center;font-size:.66rem;color:rgba(245,240,232,.18);letter-spacing:.04em;border-top:1px solid rgba(201,168,76,.07)}
@@ -145,25 +137,30 @@ footer a{color:rgba(201,168,76,.38);text-decoration:none}
   </div>
 </div>
 
-<div style="text-align:center;padding:.9rem 1.5rem;background:rgba(201,168,76,.06);border-bottom:1px solid rgba(201,168,76,.12)">
-  <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.9rem;color:rgba(245,240,232,.45)">
-    Já fez essa leitura antes? &nbsp;
-    <a href="./diagnostico.html" style="color:var(--gold);text-decoration:none;font-style:normal;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid rgba(201,168,76,.3)">Experimente o diagnóstico completo →</a>
-  </span>
-</div>
+
 
 <section class="hero">
-  <span class="badge">✦ &nbsp; Gratuito</span>
+  <span class="badge">✦ &nbsp; Experiência guiada</span>
   <h1>O que o seu<br>inconsciente<br><em>já sabe.</em></h1>
   <p class="hero-sub">Uma experiência guiada que revela o que o seu inconsciente carrega — e que a sua mente consciente ainda não consegue ver.</p>
   <div class="hero-meta">
     <span>Menos de 10 minutos</span>
-    <span>Sem cadastro</span>
-    <span>100% gratuito</span>
+    <span>Quatro símbolos</span>
+    <span>Envio pelo WhatsApp</span>
   </div>
   <p class="scroll-hint">A experiência começa agora</p>
 </section>
 
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <span class="section-label">Relatos de quem já fez</span>
+    <h2>Às vezes, poucos minutos mudam a forma de enxergar uma escolha.</h2>
+    <div class="testimonial-grid">
+      <blockquote class="testimonial-card">“Eu não esperava que uma dinâmica tão simples trouxesse tanta clareza. A leitura colocou em palavras um padrão que eu repetia há anos sem perceber.”<cite>Participante dos Primeiros Sinais</cite></blockquote>
+      <blockquote class="testimonial-card">“Comecei com curiosidade e um pouco de desconfiança. Quando li a devolutiva, precisei parar por alguns minutos. Reconheci situações e escolhas que fazem parte da minha vida.”<cite>Participante dos Primeiros Sinais</cite></blockquote>
+    </div>
+  </div>
+</section>
 
 <section class="bio-section">
   <div class="bio-inner">
@@ -291,12 +288,11 @@ footer a{color:rgba(201,168,76,.38);text-decoration:none}
     </div>
 
     <div class="send-wrap">
-      <button class="btn-send" id="btn-cadastro" onclick="salvarEContinuar()">
+      <button class="btn-send" id="btn-whatsapp" onclick="enviarWhatsApp()">
         Quero minha leitura
       </button>
-      <a class="btn-next" href="https://app.ocodigointerno.com.br/?area=primeiros-sinais#proximo-passo">Já fiz Primeiros Sinais · Quero continuar →</a>
-      <p class="send-note">Suas respostas serão guardadas antes da criação da conta.</p>
-      <p class="val-msg" id="val-msg">⚠ Descreva os quatro símbolos antes de continuar.</p>
+      <p class="send-note">Suas respostas serão preparadas em uma mensagem para o WhatsApp de atendimento.</p>
+      <p class="val-msg" id="val-msg">⚠ Descreva os quatro símbolos antes de enviar.</p>
     </div>
   </div>
 </section>
@@ -308,22 +304,22 @@ footer a{color:rgba(201,168,76,.38);text-decoration:none}
       <div class="next-step">
         <div class="next-num">1</div>
         <div>
-          <h4>Suas respostas ficam guardadas</h4>
-          <p>Você cria sua conta sem precisar escrever tudo novamente. A dinâmica é vinculada automaticamente ao seu cadastro.</p>
+          <h4>Suas respostas vão para o WhatsApp</h4>
+          <p>Ao tocar em “Quero minha leitura”, o WhatsApp abre com suas respostas organizadas em uma mensagem pronta para enviar.</p>
         </div>
       </div>
       <div class="next-step">
         <div class="next-num">2</div>
         <div>
-          <h4>O campo é interpretado</h4>
-          <p>Cada detalhe que você descreveu carrega informação sobre o campo que opera em você. Ravel lê a combinação e identifica o que está ativo.</p>
+          <h4>Eu leio o que você escreveu</h4>
+          <p>Depois que você enviar a mensagem, vou ler suas respostas e conversar com você sobre o que percebeu.</p>
         </div>
       </div>
       <div class="next-step">
         <div class="next-num">3</div>
         <div>
-          <h4>Você recebe a leitura</h4>
-          <p>A leitura completa fica disponível na sua conta. Você poderá voltar para consultar quando quiser.</p>
+          <h4>Você recebe meu retorno</h4>
+          <p>Eu respondo pelo WhatsApp de atendimento e explico como podemos seguir a partir do que você compartilhou.</p>
         </div>
       </div>
     </div>
@@ -341,16 +337,7 @@ footer a{color:rgba(201,168,76,.38);text-decoration:none}
   </div>
 </section>
 
-<section class="upsell-section">
-  <div class="upsell-inner">
-    <span class="upsell-eyebrow">Continue sua experiência</span>
-    <p class="upsell-text">A dinâmica gratuita é um primeiro contato. No Código Interno, você encontra um método para aprofundar a análise do inconsciente com dinâmicas, conteúdos de apoio e práticas guiadas. O acesso inclui uma análise pessoal das suas respostas, com devolutiva escrita revisada por mim. Aproveite a condição promocional: de R$ 997 por 12x de R$ 29,70 no cartão.</p>
-    <a class="btn-upsell" href="https://ocodigointerno.com.br/ponto-de-virada/">
-      Quero encontrar meu próximo passo
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
-</section>
+
 
 <div style="text-align:center;padding:2rem 1.5rem 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88rem;color:rgba(245,240,232,.2)">O inconsciente já mostrou. Agora é a sua vez de olhar.</div>
 <footer>
@@ -365,37 +352,25 @@ try {
   camposDinamica.forEach(function(id){ var campo=document.getElementById(id); if(campo&&rascunho[id]) campo.value=rascunho[id]; });
   camposDinamica.forEach(function(id){ var campo=document.getElementById(id); if(campo) campo.addEventListener('input',function(){ var dados={}; camposDinamica.forEach(function(chave){dados[chave]=document.getElementById(chave).value}); localStorage.setItem('codigo-interno-dinamica',JSON.stringify(dados)); }); });
 } catch (_) {}
-async function salvarEContinuar() {
+function enviarWhatsApp() {
   var c = document.getElementById('f-corredor').value.trim();
   var p = document.getElementById('f-porta').value.trim();
   var ch = document.getElementById('f-chave').value.trim();
   var a = document.getElementById('f-animal').value.trim();
+  var warning = document.getElementById('val-msg');
   if (!c || !p || !ch || !a) {
-    document.getElementById('val-msg').style.display = 'block';
+    warning.style.display = 'block';
     return;
   }
-  document.getElementById('val-msg').style.display = 'none';
+  warning.style.display = 'none';
   var nome = document.getElementById('f-nome').value.trim();
-  var button = document.getElementById('btn-cadastro');
-  button.disabled = true;
-  button.textContent = 'Guardando suas respostas…';
-  try {
-    var response = await fetch('https://app.ocodigointerno.com.br/api/free-dynamic/draft', {
-      method: 'POST',
-      headers: {'content-type':'application/json'},
-      body: JSON.stringify({fullName:nome,answers:{Corredor:c,Porta:p,Chave:ch,Animal:a}})
-    });
-    var body = await response.json();
-    if (!response.ok || !body.signupUrl) throw new Error(body.error || 'Não foi possível guardar sua dinâmica.');
-    localStorage.removeItem('codigo-interno-dinamica');
-    window.location.href = body.signupUrl;
-  } catch (error) {
-    var warning = document.getElementById('val-msg');
-    warning.textContent = '⚠ ' + (error.message || 'Não foi possível continuar. Suas respostas continuam nesta página; tente novamente.');
-    warning.style.display = 'block';
-    button.disabled = false;
-    button.textContent = 'Quero minha leitura';
-  }
+  var msg = 'Olá, Ravel! Meu nome é ' + (nome || 'não informado') + ' e fiz a dinâmica Primeiros Sinais. Aqui estão minhas respostas:\n\n';
+  msg += '*O Corredor:*\n' + c + '\n\n';
+  msg += '*A Porta:*\n' + p + '\n\n';
+  msg += '*A Chave:*\n' + ch + '\n\n';
+  msg += '*O Animal:*\n' + a + '\n\n';
+  msg += 'Quero receber minha leitura.';
+  window.open('https://wa.me/5574999943621?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 }
 </script>
 </body>
