@@ -86,6 +86,18 @@ footer{padding:24px;border-top:1px solid var(--line);color:#797262;font-size:.65
 .brand-left{display:flex;align-items:center;gap:12px}
 .brand-emblem{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
 .hero-logo{display:block;width:min(240px,58vw);margin:0 auto 26px;-webkit-mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,#000 76%,transparent 100%);mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,#000 76%,transparent 100%)}
+
+/* ===== ajuste desktop ===== */
+@media(min-width:900px){
+  main{max-width:740px;padding-top:64px}
+  .screen{border:1px solid var(--line);background:rgba(255,255,255,.02);padding:48px 52px}
+  .screen.center{padding:64px 52px}
+  h1{font-size:3.4rem}
+}
+
+.founder{margin:0 0 18px;padding:14px 18px;border:1px dashed var(--gold);color:var(--soft);font-size:.95rem;line-height:1.65;text-align:center}
+.founder strong{color:var(--gold);font-weight:600}
+.founder{margin-top:20px}
 </style>
 
 <!-- Pixel da Meta: Ravel-ADM -->
@@ -187,6 +199,7 @@ fbq('track', 'PageView');
         <li>Espaço para perguntas</li>
         <li>Avisos e links no seu WhatsApp</li>
       </ul>
+      <p class="founder"><strong>Membros fundadores: primeiras 100 vagas.</strong> Quem entra agora paga R$ 29,91/mês e mantém esse valor enquanto estiver no Círculo. Depois dos 100 primeiros, o preço sobe para R$ 97/mês.</p>
       <p class="price" aria-label="R$ 29,91">R$ 29<span class="price-cents">,91</span></p>
       <p class="frequency">por mês · assinatura mensal, cancele quando quiser, sem fidelidade</p>
       <a class="button" id="checkoutBtn" href="#" target="_blank" rel="noopener">Entrar no Círculo →</a>
@@ -241,6 +254,17 @@ fbq('track', 'PageView');
       ],
       closing: 'Na quarta, às 20h, eu explico como a Escassez é formada no inconsciente e você vai aprender a quebrar esse e outros padrões.'
     },
+    sobrevivencia: {
+      name: 'a Sobrevivência',
+      title: 'Seu símbolo dominante é <span class="result-symbol">a Sobrevivência</span>',
+      paragraphs: [
+        'Quando o dinheiro entra, ele já chega comprometido. Mal paga o básico, aluguel, comida, contas, e some. Não sobra para guardar, para investir, para você. E quando aparece um imprevisto, vira dívida, porque nunca houve folga.',
+        'Em algum momento, viver foi apagar incêndio todos os dias, e seu inconsciente registrou esse símbolo: dinheiro é para sobreviver ao mês, não para construir. Hoje ele acessa a Sobrevivência em cada decisão e mantém você no modo urgência, mesmo quando uma folga aparece.',
+        '<strong>Seu inconsciente não erra. Ele protege.</strong> A Sobrevivência protege você de sonhar e se frustrar.',
+        'No Círculo Código Interno, a gente lê esse símbolo ao vivo, em grupo, toda quarta às 20h, para você sair do modo urgência e começar a enxergar onde a folga pode nascer.'
+      ],
+      closing: 'Na quarta, às 20h, eu explico como a Sobrevivência é formada no inconsciente e você vai aprender a quebrar esse e outros padrões.'
+    },
     reconhecimento: {
       name: 'o Reconhecimento',
       title: 'Seu símbolo dominante é <span class="result-symbol">o Reconhecimento</span>',
@@ -282,6 +306,7 @@ fbq('track', 'PageView');
     { text: 'Quando o dinheiro entra, o que acontece primeiro?', options: [
       ['Resolvo a vida de todo mundo e não sobra nada para mim.', 'servidora'],
       ['Fico com medo de faltar depois e seguro tudo que posso.', 'escassez'],
+      ['Ele já chega comprometido: mal paga o básico e some.', 'sobrevivencia'],
       ['Penso em como mostrar que estou conseguindo.', 'reconhecimento'],
       ['Tenho medo de que, se eu tiver mais, as pessoas se afastem.', 'rejeicao'],
       ['Sinto que ainda não mereço ficar com esse dinheiro.', 'permissao']
@@ -289,6 +314,7 @@ fbq('track', 'PageView');
     { text: 'Quando alguém te pede ajuda ou um favor, como você costuma reagir?', options: [
       ['Quase sempre digo sim, mesmo sobrecarregada.', 'servidora'],
       ['Ajudo, mas fico calculando o que isso vai me custar.', 'escassez'],
+      ['Quero ajudar, mas mal consigo dar conta das minhas contas.', 'sobrevivencia'],
       ['Ajudo principalmente quando isso pode ser reconhecido.', 'reconhecimento'],
       ['Tenho medo de decepcionar e perder a relação.', 'rejeicao'],
       ['Acho que outra pessoa faria melhor do que eu.', 'permissao']
@@ -296,6 +322,7 @@ fbq('track', 'PageView');
     { text: 'Na hora de uma decisão importante, o que pesa mais?', options: [
       ['A necessidade de quem depende de mim.', 'servidora'],
       ['O medo de faltar dinheiro ou segurança.', 'escassez'],
+      ['A urgência de pagar o básico e não ficar devendo.', 'sobrevivencia'],
       ['A vontade de ser valorizada e reconhecida.', 'reconhecimento'],
       ['O medo de errar e ser criticada.', 'rejeicao'],
       ['A sensação de que ainda não estou pronta.', 'permissao']
@@ -303,6 +330,7 @@ fbq('track', 'PageView');
     { text: 'Como você se sente em relação a dinheiro e segurança?', options: [
       ['Dinheiro para mim é para cuidar dos outros. Para mim, sempre depois.', 'servidora'],
       ['Nunca parece suficiente. Posso perder tudo a qualquer momento.', 'escassez'],
+      ['O que entra mal cobre o básico. Sobrar parece impossível.', 'sobrevivencia'],
       ['Meu valor está ligado ao quanto eu ganho e conquisto.', 'reconhecimento'],
       ['Se eu prosperar, posso me afastar de quem eu amo.', 'rejeicao'],
       ['Prosperidade parece ser para outras pessoas, não para mim.', 'permissao']
@@ -310,6 +338,7 @@ fbq('track', 'PageView');
     { text: 'Quando você sabe que precisa mudar algo importante, o que mais te prende?', options: [
       ['Coloco as necessidades dos outros na frente das minhas.', 'servidora'],
       ['Medo de perder o pouco de segurança que tenho.', 'escassez'],
+      ['Não sobra dinheiro nem energia: vivo apagando incêndio.', 'sobrevivencia'],
       ['Preciso provar que consigo antes de me permitir mudar.', 'reconhecimento'],
       ['Medo de decepcionar as pessoas e ficar sozinha.', 'rejeicao'],
       ['Culpa quando penso em me priorizar.', 'permissao']
